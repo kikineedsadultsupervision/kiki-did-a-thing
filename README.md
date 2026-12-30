@@ -12,8 +12,8 @@
 
 | thing | what it is | state |
 |:--|:--|:--|
-| 🧋 [**bobatea**](../../../bobatea) | my terminal ide. free, pink, mine | `brewed` |
-| ✨ **???** | something is cooking | `soon` |
+|  [**bobatea**](../../../bobatea) | my terminal ide. free, pink, mine | `brewed` |
+|  **???** | something is cooking | `soon` |
 
 ### ✧ grab everything
 
